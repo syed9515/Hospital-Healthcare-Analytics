@@ -172,7 +172,9 @@ Key features:
 - Disease severity distribution
 - Interactive slicers
 
-<img width="731" height="413" alt="01_Executive_Overview" src="https://github.com/user-attachments/assets/975efc84-af46-43bf-ac22-b7fccbfefe30" />
+
+![Executive Overview](./01_Executive_Overview.png)
+
 
 
 ### Page 2 — Patient Demographics & Disease Analysis
@@ -191,7 +193,8 @@ Key features:
 - Regional patient distribution
 - Residential area distribution
 
-<img width="655" height="406" alt="02_Patient_Demographics" src="https://github.com/user-attachments/assets/b5fecf73-dd8c-4f6b-a1a3-379852acf2f4" />
+
+![Patient Demographics](./02_Patient_Demographics.png)
 
 
 ### Page 3 — Hospital Performance & Treatment Analysis
@@ -211,7 +214,9 @@ Key features:
 - Average treatment cost by severity
 - Average hospital stay by hospital type
 
-<img width="659" height="405" alt="03_Hospital_Performance" src="https://github.com/user-attachments/assets/47bbeed6-c2fe-49fa-8af9-e8223f5107dc" />
+
+![Hospital Performance](./03_Hospital_Performance.png)
+
 
 
 ## 💡 Key Business Insights
@@ -270,44 +275,37 @@ Key features:
 | Operational Efficiency | Analyze prolonged hospital stays and potential discharge delays. |
 | Regional Planning | Combine regional patient volumes with population and healthcare capacity data. |
 
+
 ## 📁 Repository Structure
 
+```text
 Hospital-Healthcare-Analytics/
 │
-├── Dataset/
-│   └── Hospital_Final_Cleaned.csv
-│
-├── Excel/
-│   └── Hospital_Data_Cleaning.xlsx
-│
-├── SQL/
-│
-│   └── Hospital_SQL_Analysis.sql
-│
-├── Python/
-│   └── Hospital_EDA.ipynb
-│
-├── Power BI/
-│   └── Hospital-Healthcare-Analytics.pbix
-│
-├── Dashboard Preview/
-│   ├── 01_Executive_Overview.png
-│   ├── 02_Patient_Demographics.png
-│   └── 03_Hospital_Performance.png
-│
+├── 01_Executive_Overview.png
+├── 02_Patient_Demographics.png
+├── 03_Hospital_Performance.png
+├── Hospital-Healthcare-Analytics.pbix
+├── Hospital_Cleaned.xlsx
+├── Hospital_Final_Cleaned.csv
+├── Hospital_Healthcare_Analysis.ipynb
+├── Hospital_SQL_Analysis.sql
 └── README.md
+```
+
 
 ## ▶️ How to Explore This Project
 
 1. Download or clone this repository.
-2. Explore the cleaned dataset in the Dataset folder.
-3. Review the Excel data cleaning workbook.
+2. Explore the cleaned dataset in `Hospital_Final_Cleaned.csv`.
+3. Review the Excel workbook `Hospital_Cleaned.xlsx`.
 4. Create the MySQL database and import the cleaned dataset.
-5. Execute the SQL analysis scripts.
-6. Open the Python notebook and install the required libraries.
-7. Open the PBIX file using Power BI Desktop.
-8. Update local data source paths if required.
-9. Explore the dashboards using interactive slicers.
+5. Execute `Hospital_SQL_Analysis.sql`.
+6. Open `Hospital_Healthcare_Analysis.ipynb` using Jupyter Notebook.
+7. Install the required Python libraries.
+8. Open `Hospital-Healthcare-Analytics.pbix` using Power BI Desktop.
+9. Update the local data source paths if required.
+10. Explore the interactive dashboards using slicers and filters.
+
 
 ## ⚠️ Limitations
 
