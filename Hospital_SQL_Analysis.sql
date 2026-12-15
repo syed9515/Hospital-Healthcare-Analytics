@@ -155,7 +155,7 @@ ORDER BY total_patients DESC;
 SELECT outcome, COUNT(*) AS total_patients,
 ROUND(COUNT(*) * 100.0 / (SELECT COUNT(*) FROM hospital_patients),2)
 AS outcome_percentage
-FROM hospital_patient
+FROM hospital_patients
 GROUP BY outcome
 ORDER BY total_patients DESC;
 
